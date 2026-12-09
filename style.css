@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.container {
+background-color: white;
+width: 100%;
+max-width: 500px;
+padding: 30px;
+box-shadow: 0 5px 20px #00000015 ;
+}
+h1 {
+    text-align: center;
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+.subtitle {
+    text-align: centre;
+    color: #666;
+    margin-bottom: 25px;
+}
+.task-input {
+    display: flex;
+    gap: 10; 
+}
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 2px solid #2563eb;
+    border-radius: 6px;
+    font-size: 15px
+}
+button {
+    border: none;
+    padding: 12px 15px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+#addBtn {
+    background: #2563eb;
+}
+#addBtn:hover {
+    background: #1d4ed8;
+}
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 22px 0;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+}
+#completed {
+    color: #16a34a;
+}
+#pending {
+    color: #dc2626;
+}
+ul {
+   list-style: none; 
+}
+li {
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: #f8fafc;
+    padding: 12px;
+    margin-bottom: 6px;
+    border-radius: 6px;
+    border-left: 4px solid #2563eb;
+}
+.task-text {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+li.completed {
+    border-left-color: #16a34a;
+}
+.actions {
+    display: flex;
+    gap: 6px;
+}
+.complete-btn {
+    background: #16a34a;
+}
+.delete-bin {
+    background: #dc2626;
+}
+.complete-btn:hover {
+    background: #15803d;
+}
+.delete-btn:hover {
+    background: #b91c1c;
+}
+/* Mobile screen */
+@media (max-width: 400px) {
+  .container {
+    padding: 18px;
+  }
+
+  .stats {
+    font-size: 12px;
+  }
+
+  .task-input {
+    flex-wrap: wrap;
+  }
+
+  #addBtn {
+    width: 100%;
+  }
+} 
